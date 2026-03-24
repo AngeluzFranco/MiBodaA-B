@@ -83,7 +83,7 @@ function initCarousel() {
     const indicators = document.querySelectorAll('.indicator');
     let currentSlide = 0;
     let autoPlayInterval;
-    const slideInterval = 5000; // 4 segundos entre cada slide
+    const slideInterval = 3000; // 4 segundos entre cada slide
     
     // Mostrar slide específico
     function showSlide(index) {
