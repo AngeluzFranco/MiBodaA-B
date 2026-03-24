@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angeluz & Brenda - Nuestra Boda</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">A & B</a>
+            
+            <!-- Menú hamburguesa para móvil -->
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            
+            <!-- Enlaces de navegación -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#evento" class="nav-link">Evento</a></li>
+                <li><a href="#vestimenta" class="nav-link">Vestimenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ==================== SECCIÓN 1: INICIO (HERO) ==================== -->
+    <section id="inicio" class="hero-section">
+        <!-- Carrusel de imágenes -->
+        <div class="carousel" id="carousel">
+            <div class="carousel-slides">
+                <!-- Las imágenes del carrusel - Reemplaza con tus propias imágenes -->
+                <div class="carousel-slide active">
+                    <img src="img/DSCN0182.JPG" 
+                         alt="Foto de la pareja 1" loading="lazy">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/DSCN0193.JPG" 
+                         alt="Foto de la pareja 2" loading="lazy">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/DSCN0237.JPG" 
+                         alt="Foto de la pareja 3" loading="lazy">
+                </div>
+                <div class="carousel-slide">
+                    <img src="img/DSCN0263.JPG" 
+                         alt="Foto de la pareja 4" loading="lazy">
+                </div>
+            </div>
+            
+            <!-- Overlay oscuro para mejor legibilidad -->
+            <div class="carousel-overlay"></div>
+            
+            <!-- Indicadores del carrusel -->
+            <div class="carousel-indicators">
+                <button class="indicator active" data-slide="0"></button>
+                <button class="indicator" data-slide="1"></button>
+                <button class="indicator" data-slide="2"></button>
+                <button class="indicator" data-slide="3"></button>
+            </div>
+        </div>
+        
+        <!-- Contenido del Hero -->
+        <div class="hero-content">
+            <p class="hero-subtitle fade-in">Nos casamos</p>
+            <h1 class="hero-title fade-in">Angeluz & Brenda</h1>
+            <div class="hero-divider fade-in">
+                <span class="divider-line"></span>
+                <i class="fas fa-heart"></i>
+                <span class="divider-line"></span>
+            </div>
+            <p class="hero-date fade-in">
+                <i class="far fa-calendar-alt"></i>
+                2 de Mayo, 2026
+            </p>
+            <p class="hero-venue fade-in">
+                <i class="fas fa-map-marker-alt"></i>
+                El jardín del castillo, Temixco
+            </p>
+        </div>
+        
+        <!-- Mensaje de agradecimiento -->
+        <div class="hero-thanks fade-in">
+            <p>"Gracias por ser parte de nuestra historia y acompañarnos en este día tan especial"</p>
+        </div>
+        
+        <!-- Flecha de scroll -->
+        <a href="#evento" class="scroll-arrow">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ==================== SECCIÓN 2: EVENTO ==================== -->
+    <section id="evento" class="event-section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">El Evento</h2>
+                <p class="section-subtitle">Los detalles de nuestra celebración</p>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-ring"></i>
+                    <span></span>
+                </div>
+            </div>
+            
+            <div class="event-cards">
+                <!-- Tarjeta de Recepción -->
+                <div class="event-card fade-in-up">
+                    <div class="event-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <h3>Recepción</h3>
+                    <p class="event-time">
+                        <i class="far fa-clock"></i>
+                        2:00 PM
+                    </p>
+                    <p class="event-location">El jardín del castillo</p>
+                    <p class="event-address">Josefa Ortiz de Domínguez 50, Acatlipa Centro, 62586 Temixco, Mor.</p>
+                </div>
+            </div>
+            
+            <!-- Mapa y Croquis -->
+            <div class="location-section">
+                <h3 class="location-title fade-in-up">
+                    <i class="fas fa-map-marked-alt"></i>
+                    ¿Cómo llegar?
+                </h3>
+                
+                <div class="location-grid">
+                    <!-- Mapa de Google -->
+                    <div class="map-container fade-in-up">
+                        <h4>Ubicación del Salón</h4>
+                        <div class="map-wrapper">
+                            <!-- Reemplaza con tu propio embed de Google Maps -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3775.5!2d-99.2308!3d18.8542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cddf5dd5f5f5f5%3A0x1234567890abcdef!2sJosefa%20Ortiz%20de%20Dom%C3%ADnguez%2050%2C%20Acatlipa%20Centro%2C%2062586%20Temixco%2C%20Mor.!5e0!3m2!1ses!2smx!4v1690000000000!5m2!1ses!2smx"
+                                width="100%" 
+                                height="300" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.app.goo.gl/toQ9cx6wYewE3C1x9" target="_blank" class="btn btn-outline">
+                            <i class="fas fa-directions"></i>
+                            Abrir en Google Maps
+                        </a>
+                    </div>
+                    
+                    <!-- Croquis Visual -->
+                    <div class="sketch-container fade-in-up">
+                        <h4>Croquis de Referencia</h4>
+                        <div class="sketch-map">
+                            <img src="img/croquis.png" alt="Croquis de ubicación" style="width: 100%; height: auto; border-radius: 10px;">
+                        </div>
+                        <p class="sketch-note">
+                            <i class="fas fa-info-circle"></i>
+                            Josefa Ortiz de Domínguez 50, Acatlipa Centro, Temixco
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SECCIÓN 3: VESTIMENTA ==================== -->
+    <section id="vestimenta" class="dress-section">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Código de Vestimenta</h2>
+                <p class="section-subtitle">Elegante / Formal</p>
+                <div class="title-decoration">
+                    <span></span>
+                    <i class="fas fa-tshirt"></i>
+                    <span></span>
+                </div>
+            </div>
+            
+            <!-- Nota sobre el clima -->
+            <div class="weather-note fade-in-up">
+                <div class="weather-icon">
+                    <i class="fas fa-sun"></i>
+                </div>
+                <p>
+                    Nuestro evento será en <strong>Temixco, Morelos</strong> durante el mes de <strong>Mayo</strong>. 
+                    El clima será <strong>cálido</strong> (aproximadamente 25-30°C), por lo que te recomendamos 
+                    ropa fresca y cómoda pero elegante.
+                </p>
+            </div>
+            
+            <!-- Columnas de vestimenta -->
+            <div class="dress-grid">
+                <!-- Vestimenta Hombres -->
+                <div class="dress-card fade-in-up">
+                    <div class="dress-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Caballeros</h3>
+                    <ul class="dress-list">
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Camisa formal de manga larga o corta</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Pantalón de vestir</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Saco ligero (opcional)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Zapatos de vestir</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Colores: beige, negro, gris</span>
+                        </li>
+                    </ul>
+                    <div class="dress-colors">
+                        <span class="color-sample" style="background: #1a1a1a;"></span>
+                        <span class="color-sample" style="background: #7f8c8d;"></span>
+                        <span class="color-sample" style="background: #d4a574;"></span>
+                        <span class="color-sample" style="background: #f5f5dc;"></span>
+                    </div>
+                </div>
+                
+                <!-- Vestimenta Mujeres -->
+                <div class="dress-card fade-in-up">
+                    <div class="dress-icon">
+                        <i class="fas fa-female"></i>
+                    </div>
+                    <h3>Damas</h3>
+                    <ul class="dress-list">
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Vestidos frescos y elegantes</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Telas ligeras (lino, algodón, gasa)</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Colores vibrantes o pasteles</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Tacones cómodos o flats elegantes</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check"></i>
+                            <span>Evitar blanco (reservado para la novia)</span>
+                        </li>
+                    </ul>
+                    <div class="dress-colors">
+                        <span class="color-sample" style="background: #87a96b;"></span>
+                        <span class="color-sample" style="background: #e6b8af;"></span>
+                        <span class="color-sample" style="background: #b4d7e8;"></span>
+                        <span class="color-sample" style="background: #f4e4c1;"></span>
+                    </div>
+                </div>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">A & B</div>
+                <p class="footer-date">2 de Mayo, 2026</p>
+                <div class="footer-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+                <p class="footer-message">¡Los esperamos con mucha ilusión!</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
